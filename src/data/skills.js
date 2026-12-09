@@ -1,0 +1,51 @@
+export const SKILL_CATEGORIES = [
+  {
+    id: 'languages',
+    title: 'Programming Languages',
+    icon: 'Code2',
+    accent: 'purple',
+    items: ['C++', 'Python', 'Java', 'JavaScript'],
+  },
+  {
+    id: 'core-cs',
+    title: 'Core Computer Science',
+    icon: 'Cpu',
+    accent: 'blue',
+    items: [
+      'Data Structures and Algorithms',
+      'Object-Oriented Programming',
+      'DBMS',
+      'Operating Systems',
+      'Computer Networks',
+      'SQL',
+    ],
+  },
+  {
+    id: 'frontend',
+    title: 'Frontend',
+    icon: 'Layout',
+    accent: 'cyan',
+    items: ['HTML', 'CSS', 'JavaScript', 'React.js'],
+  },
+  {
+    id: 'backend',
+    title: 'Backend',
+    icon: 'Server',
+    accent: 'purple',
+    items: ['Node.js', 'Express.js', 'Flask', 'Spring Boot'],
+  },
+  {
+    id: 'tools',
+    title: 'Tools and Technologies',
+    icon: 'Wrench',
+    accent: 'blue',
+    items: ['Git', 'GitHub', 'MongoDB', 'MySQL', 'Docker', 'Linux'],
+  },
+  {
+    id: 'ai-ml',
+    title: 'AI / ML',
+    icon: 'BrainCircuit',
+    accent: 'cyan',
+    items: ['Machine Learning', 'NumPy', 'Pandas', 'Scikit-learn'],
+  },
+];
